@@ -1,0 +1,20 @@
+{
+  "name": "django_cprofile_middleware",
+  "package": "django-cprofile-middleware",
+  "version": "1.0.0",
+  "title": "مكتبة django_cprofile_middleware — مكتبة django_cprofile_middleware للغة APL للغة APL",
+  "description": "مكتبة django_cprofile_middleware للغة APL. كلمات عربية للغة APL تلف حزمة django_cprofile_middleware.",
+  "entry": "django_cprofile_middleware_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-cprofile-middleware"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_cprofile_middleware"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_cprofile_middleware"
+}
